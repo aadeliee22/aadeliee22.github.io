@@ -15,6 +15,7 @@ excerpt: "Invited and contributed talks by Hyejin Kim."
 ## Invited talks
 
 <div class="talk-list">
+  <div><time>Dec. 2026</time><p><strong>Physics-guided learning for reading and running quantum devices: a neutral-atom compiler agent</strong><br><a href="https://quantuminstitute.yale.edu/events/2026-12-10-yqi-talk-hyejin-kim-cornell-university">YQI Talk, Yale Quantum Institute</a>, New Haven, CT, USA</p></div>
   <div><time>Oct. 2026</time><p><strong>Learning Atom Trajectories: Hardware-aware Compilation for Reconfigurable Neutral-Atom Arrays</strong><br>Invited Talk, Marquardt Division, Max Planck Institute for the Science of Light, Erlangen, Germany</p></div>
   <div><time>Jun. 2026</time><p><strong>AI for Quantum: Decoding logical circuits and compilation on neutral-atom platforms</strong><br>Research Seminar, LG Electronics, Seoul, South Korea</p></div>
   <div><time>Jun. 2026</time><p><strong>Reinforcement learning for hardware-aware reconfigurable atom array compilation</strong><br>Lunch Seminar, Department of Quantum Information Engineering, Sungkyunkwan University, Suwon, South Korea</p></div>
