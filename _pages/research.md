@@ -58,11 +58,12 @@ My research approaches this question at three levels. I learn physical structure
 
 <section id="neutral-atom-compilation" class="project-detail">
   <div class="project-detail__text">
-    <p class="project-status">Manuscript in preparation (2026)</p>
+    <p class="project-status">Preprint · arXiv (2026)</p>
     <h2>Neutral Atom Compiler Agent</h2>
     <p>Reconfigurable atom arrays provide flexible connectivity by physically transporting qubits, but compilation must jointly coordinate placement, parallel movement, gate scheduling, and hardware constraints. NACA formulates these coupled choices as structured sequential decision-making.</p>
     <p>An autoregressive policy constructs simultaneous transport batches while state-dependent masks exclude invalid actions. Heuristic imitation supplies feasible initial behavior, and reinforcement learning refines the policy against an end-to-end hardware error model.</p>
     <p>Under the modeled error assumptions in our study, NACA reduces atom transfers and execution time, improves fidelity over the heuristic baseline, and transfers without retraining across circuit sizes and families.</p>
+    <p class="text-links"><a href="https://arxiv.org/abs/2612.37364">arXiv:2612.37364</a></p>
   </div>
   <figure class="project-detail__figure">
     <img src="{{ '/assets/images/research/naca-overview.png' | relative_url }}" alt="Hardware-aware compilation of reconfigurable neutral-atom arrays with NACA">
