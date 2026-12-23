@@ -66,14 +66,14 @@ My research approaches this question at three levels. I learn physical structure
     <p class="text-links"><a href="https://arxiv.org/abs/2612.37364">arXiv:2612.37364</a></p>
   </div>
   <figure class="project-detail__figure">
-    <img src="{{ '/assets/images/research/naca-overview.png' | relative_url }}" alt="Hardware-aware compilation of reconfigurable neutral-atom arrays with NACA">
-    <figcaption>NACA constructs physically valid parallel transport batches autoregressively.</figcaption>
+    <img src="{{ '/assets/images/research/naca-fig2.png' | relative_url }}" alt="NACA encoder and decoder on the device clock and a fictitious clock, entangling-site selection for CZ and CCZ gates, gate couplings in atom self-attention, and the log-fidelity gap to the heuristic during training">
+    <figcaption>Two-clock architecture and physics-guided training of NACA.</figcaption>
   </figure>
 </section>
 
 <figure class="full-width-figure">
-  <img src="{{ '/assets/images/research/naca-results.png' | relative_url }}" alt="Comparison of modeled circuit fidelity for NACA and a heuristic compiler on error-correction state preparation and ripple-carry adders">
-  <figcaption>Modeled fidelity comparison on error-correction state-preparation circuits and ripple-carry adders.</figcaption>
+  <img src="{{ '/assets/images/research/naca-fig1.png' | relative_url }}" alt="Atom world lines moving between storage and entangling zones over the device clock, NACA building one transport batch step by step, and the rule that excludes inadmissible moves">
+  <figcaption>Neutral-atom compilation as weaving world lines one stroke at a time.</figcaption>
 </figure>
 
 ## Robust learning under severe corruption
